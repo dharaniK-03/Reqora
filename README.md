@@ -24,7 +24,7 @@ Reqora helps Business Analysts (BAs) manage the software requirements process, f
 | Database | PostgreSQL with pgvector |
 | AI | Ollama (local pre-trained models), embedding model |
 | Documents and diagrams | Open XML SDK, LibreOffice, PlantUML, Mermaid.js |
-| Tools | Docker, Git, GitHub |
+| Tools | Git, GitHub |
 
 ## Project structure
 
@@ -39,7 +39,6 @@ data/       Labelled test data for AI evaluation
 
 ### Prerequisites
 
-- Docker Desktop
 - .NET SDK
 - Node.js
 - Ollama
@@ -47,7 +46,7 @@ data/       Labelled test data for AI evaluation
 ### Start the database
 
 ```
-docker compose up -d
+
 ```
 
 ### Run the backend
