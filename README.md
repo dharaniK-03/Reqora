@@ -17,7 +17,7 @@ Each module has a matching folder in the backend (`Modules/`), the backend tests
 | 6 | BRD and SRS generation and editing | `Documents` |
 | 7 | Stakeholder review and approval | `Reviews` |
 | 8 | Development artifacts (user stories, use cases, acceptance criteria, traceability matrix) | `Artifacts` |
-| 9 | UAT scenario generation and requirement validation reports | `Uat` |
+| 9 | UAT scenario generation and requirement validation reports | `UAT` |
 
 ## Tech stack
 
