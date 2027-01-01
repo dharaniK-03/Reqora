@@ -18,7 +18,7 @@ export function AuthFrame({ children, badge, back, footer, note }: {
 
 export function WorkspaceHeader() {
   return <header className="workspace-header"><div className="page-shell workspace-bar">
-    <div className="workspace-left"><Brand compact /><nav aria-label="Main navigation">
+    <div className="workspace-left"><Brand compact to="/projects" /><nav aria-label="Main navigation">
       <NavLink to="/projects">Projects</NavLink>
       <NavLink to="/notifications">Notifications</NavLink>
       <NavLink to="/profile">Profile &amp; Settings</NavLink>

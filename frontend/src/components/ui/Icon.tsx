@@ -24,6 +24,11 @@ const paths = {
   search: <><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></>,
   close: <path d="m6 6 12 12M18 6 6 18"/>,
   userAdd: <><circle cx="8" cy="7" r="3"/><path d="M2 20v-2a6 6 0 0 1 12 0v2m4-12v8m-4-4h8"/></>,
+  work: <><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3"/></>,
+  checklist: <><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m6 12 2 2 4-5m2 1h4m-4 4h4"/></>,
+  warning: <><path d="m12 3 10 18H2zM12 9v5m0 3v1"/></>,
+  plus: <path d="M12 4v16M4 12h16"/>,
+  edit: <path d="m4 16 12-12 4 4L8 20l-5 1zM13 7l4 4"/>,
 } satisfies Record<string, ReactNode>;
 
 export type IconName = keyof typeof paths;
