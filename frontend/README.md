@@ -22,7 +22,13 @@ Open the URL printed by Vite. To check the production build, run `npm run build`
 | `/reset-password` | Password reset preview |
 | `/profile` | Profile and settings |
 | `/notifications` | Notifications |
+| `/admin` | Admin dashboard |
+| `/admin/users` | User management |
+| `/admin/configuration` | System configuration |
+| `/admin/logs` | Audit and AI usage log |
 
 The screens use sample data and in-memory UI state. Account actions, messages, and preferences are not connected to a backend. The sign-in preview opens the notifications screen.
+
+Admin controls also use sample data. Connection tests, invitations, and configuration saves do not contact external services.
 
 The stylesheet requests the design fonts from Google Fonts and provides local fallbacks when unavailable.
